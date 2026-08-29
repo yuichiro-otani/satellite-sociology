@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the associated Zenodo record when using these reproducibility materials."
+title: "Satellite Sociology: Reproducibility Materials"
+type: software
+authors:
+  - family-names: "Otani"
+    given-names: "Yuichiro"
+version: "1.0.0"
+date-released: "2026-08-28"
+license: MIT
+keywords:
+  - satellite sociology
+  - earth observation
+  - Sentinel-2
+  - urban geography
+  - reproducibility

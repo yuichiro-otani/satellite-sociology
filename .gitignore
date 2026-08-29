@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Frozen analytical data are archived with the Zenodo record.
+data/parquet/
+data/stac/
+
+# Generated outputs are archived with the Zenodo record.
+outputs/figures/
+outputs/tables/
+outputs/*.csv
