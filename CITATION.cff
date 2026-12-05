@@ -1,16 +1,15 @@
 cff-version: 1.2.0
-message: "Please cite the associated Zenodo record when using these reproducibility materials."
-title: "Satellite Sociology: Reproducibility Materials"
-type: software
+message: "Please cite this software release and the associated manuscript; cite the frozen data record separately."
+title: "Satellite Sociology: Reproducibility Code"
 authors:
-  - family-names: "Otani"
-    given-names: "Yuichiro"
-version: "1.0.0"
-date-released: "2026-08-28"
-license: MIT
+  - family-names: Otani
+    given-names: Yuichiro
+type: software
+version: "0.2.0-rc1"
+repository-code: "https://github.com/yuichiro-otani/satellite-sociology"
+abstract: "Consolidated reproducibility software for building-level NDVI exposure, built–vegetation imbalance, ROI, SCL, Moran, and zoning analyses. Release candidate; do not treat this metadata as proof of publication."
 keywords:
   - satellite sociology
-  - earth observation
-  - Sentinel-2
-  - urban geography
+  - NDVI
   - reproducibility
+  - spatial analysis

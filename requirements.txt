@@ -1,13 +1,19 @@
-numpy==1.26.4
-pandas==2.2.3
-geopandas==1.0.1
-shapely==2.0.7
-matplotlib==3.8.4
-seaborn==0.13.2
-contextily==1.6.2
+# Baseline software requirements for source import/reproduction (not a lockfile).
+# Verify exact versions against the original execution environment before publication.
+python-dateutil>=2.8
+numpy>=1.26
+pandas>=2.0
 scipy>=1.11
+geopandas>=0.13
+shapely>=2.0
 pyarrow>=14
+pyproj>=3.6
+pyogrio>=0.7
 requests>=2.31
+matplotlib>=3.7
+seaborn>=0.12
 rasterio>=1.3
+contextily>=1.4
 ipython>=8
 jupyterlab>=4
+pytest>=7

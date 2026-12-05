@@ -1,13 +1,40 @@
-.venv/
-__pycache__/
-.ipynb_checkpoints/
 .DS_Store
-
-# Frozen analytical data are archived with the Zenodo record.
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.part
+.pyrepl_history
+*.egg-info/
+build/
+dist/
 data/parquet/
-data/stac/
+data/*.csv
 
-# Generated outputs are archived with the Zenodo record.
-outputs/figures/
-outputs/tables/
-outputs/*.csv
+# External frozen raster/GIS inputs and generated artifacts
+data/rasters/
+data/stac/
+data/*.geojson
+data/*.zip
+
+/outputs/*
+!/outputs/README.md
+/data/tokyo_unpacked/
+
+# External analytical inputs
+/data/*.csv
+/data/*.geojson
+/data/*.zip
+/data/tokyo_unpacked/
+/data/parquet/
+/data/rasters/
+/data/stac/
+
+# Generated analytical results
+/outputs/*
+!/outputs/README.md

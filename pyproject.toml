@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-sociology-reproducibility"
+version = "0.2.0rc1"
+description = "Reproducibility code for Satellite Sociology"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Yuichiro Otani"}]
+license = {text = "MIT"}
+dependencies = ["numpy>=1.26", "pandas>=2.0", "geopandas>=0.13", "shapely>=2.0", "scipy>=1.11", "pyarrow>=14", "pyproj>=3.6", "pyogrio>=0.7", "requests>=2.31", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+notebook = ["seaborn>=0.12", "contextily>=1.4", "ipython>=8", "jupyterlab>=4", "nbformat>=5"]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
